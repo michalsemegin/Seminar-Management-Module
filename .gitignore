@@ -1,0 +1,17 @@
+# AL build output
+*.app
+
+# Downloaded symbols
+.alpackages/
+
+# AL cache / snapshots
+.alcache/
+.altemplates/
+.snapshots/
+
+# Auto-generated translation base
+Translations/*.g.xlf
+
+# Local editor / OS
+.vscode/launch.json
+.DS_Store

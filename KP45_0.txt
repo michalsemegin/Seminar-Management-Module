@@ -1,0 +1,321 @@
+INFO{
+	Nazwa programu =Symfonia ERP Kadry i Płace 22.05.101.0
+	Wersja szablonu =2
+	Kontrahent{
+		id =0
+		kod =PUT
+		nazwa =Politechnika Poznańska
+		miejscowość =
+		ulica =
+		dom =
+		lokal =
+		kodpocz =
+		rejon =
+		nip =777-00-03-699
+		tel1 =
+		tel2 =
+		fax =
+		email =
+		www =
+	}
+}
+Dokument{
+	NrKolejny =0
+	Nazwa =PŁACE 02/2024
+	Treść = luty 2024 początkowy
+	DataOkr =2024-02-01
+	DataDok =2024-04-05
+	DataOper =2024-04-05
+	DataWpływu =2024-04-05
+	Kwota =19843.2000
+	Kontrahent =0
+	KontrahentFK =0
+	NIP =
+	Sygnatura =navision\grupa548
+	SaldoPRK =0.0000
+	SaldoZRK =0.0000
+	KontoKasy =
+	NazwaKor =
+	DataKor =
+	ObsługujJak =DP
+	Zapis{
+		ZAP/ZAK =P
+		WN/MA =WN
+		Kwota =6465.1500
+		Konto =230-001
+		NumerDokDlaRK =numer = 0
+		IdDlaRozl =1
+		Opis =kwota netto
+		Równoległy =PZ
+	}
+	Zapis{
+		ZAP/ZAK =K
+		WN/MA =MA
+		Kwota =6465.1500
+		Konto =131-001
+		NumerDokDlaRK =numer = 0
+		IdDlaRozl =2
+		Opis =kwota netto
+		Równoległy =PZ
+	}
+	Zapis{
+		ZAP/ZAK =P
+		WN/MA =WN
+		Kwota =9.0000
+		Konto =406-001
+		NumerDokDlaRK =numer = 0
+		IdDlaRozl =3
+		Opis =składka na FGŚP za pracownika
+		Równoległy =PZ
+	}
+	Zapis{
+		ZAP/ZAK =K
+		WN/MA =MA
+		Kwota =9.0000
+		Konto =220-301
+		NumerDokDlaRK =numer = 0
+		IdDlaRozl =4
+		Opis =składka na FGŚP za pracownika
+		Równoległy =PZ
+	}
+	Zapis{
+		ZAP/ZAK =P
+		WN/MA =WN
+		Kwota =220.5000
+		Konto =406-001
+		NumerDokDlaRK =numer = 0
+		IdDlaRozl =5
+		Opis =składka na Fundusz Pracy za pracownika
+		Równoległy =PZ
+	}
+	Zapis{
+		ZAP/ZAK =K
+		WN/MA =MA
+		Kwota =220.5000
+		Konto =220-301
+		NumerDokDlaRK =numer = 0
+		IdDlaRozl =6
+		Opis =składka na Fundusz Pracy za pracownika
+		Równoległy =PZ
+	}
+	Zapis{
+		ZAP/ZAK =P
+		WN/MA =WN
+		Kwota =1613.7000
+		Konto =406-001
+		NumerDokDlaRK =numer = 0
+		IdDlaRozl =7
+		Opis =składka na ub. społ. finans. przez płatnika składek
+		Równoległy =PZ
+	}
+	Zapis{
+		ZAP/ZAK =K
+		WN/MA =MA
+		Kwota =1613.7000
+		Konto =220-301
+		NumerDokDlaRK =numer = 0
+		IdDlaRozl =8
+		Opis =składka na ub. społ. finans. przez płatnika składek
+		Równoległy =PZ
+	}
+	Zapis{
+		ZAP/ZAK =P
+		WN/MA =WN
+		Kwota =1233.9000
+		Konto =230-001
+		NumerDokDlaRK =numer = 0
+		IdDlaRozl =9
+		Opis =składka na ub. społ. finans. przez ubezpieczonego i PFRON
+		Równoległy =PZ
+	}
+	Zapis{
+		ZAP/ZAK =K
+		WN/MA =MA
+		Kwota =1233.9000
+		Konto =220-301
+		NumerDokDlaRK =numer = 0
+		IdDlaRozl =10
+		Opis =składka na ub. społ. finans. przez ubezpieczonego i PFRON
+		Równoległy =PZ
+	}
+	Zapis{
+		ZAP/ZAK =P
+		WN/MA =WN
+		Kwota =698.9500
+		Konto =230-001
+		NumerDokDlaRK =numer = 0
+		IdDlaRozl =11
+		Opis =składka na ub. zdrowotne (u. o pracę)
+		Równoległy =PZ
+	}
+	Zapis{
+		ZAP/ZAK =K
+		WN/MA =MA
+		Kwota =698.9500
+		Konto =220-301
+		NumerDokDlaRK =numer = 0
+		IdDlaRozl =12
+		Opis =składka na ub. zdrowotne (u. o pracę)
+		Równoległy =PZ
+	}
+	Zapis{
+		ZAP/ZAK =P
+		WN/MA =WN
+		Kwota =9000.0000
+		Konto =405-001
+		NumerDokDlaRK =numer = 0
+		IdDlaRozl =13
+		Opis =wynagrodzenie zasadnicze
+		Równoległy =PZ
+	}
+	Zapis{
+		ZAP/ZAK =K
+		WN/MA =MA
+		Kwota =9000.0000
+		Konto =230-001
+		NumerDokDlaRK =numer = 0
+		IdDlaRozl =14
+		Opis =wynagrodzenie zasadnicze
+		Równoległy =PZ
+	}
+	Zapis{
+		ZAP/ZAK =P
+		WN/MA =WN
+		Kwota =602.0000
+		Konto =230-001
+		NumerDokDlaRK =numer = 0
+		IdDlaRozl =15
+		Opis =zaliczka na p. doch. odprowadzona do US
+		Równoległy =PZ
+	}
+	Zapis{
+		ZAP/ZAK =K
+		WN/MA =MA
+		Kwota =602.0000
+		Konto =220-201
+		NumerDokDlaRK =numer = 0
+		IdDlaRozl =16
+		Opis =zaliczka na p. doch. odprowadzona do US
+		Równoległy =PZ
+	}
+	Zapis{
+		ZAP/ZAK =P
+		WN/MA =WN
+		Kwota =9.0000
+		Konto =220-301
+		NumerDokDlaRK =numer = 0
+		IdDlaRozl =17
+		Opis =składka na FGŚP za pracownika
+		Równoległy =RZ
+	}
+	Zapis{
+		ZAP/ZAK =K
+		WN/MA =MA
+		Kwota =9.0000
+		Konto =131-001
+		NumerDokDlaRK =numer = 0
+		IdDlaRozl =18
+		Opis =składka na FGŚP za pracownika
+		Równoległy =RZ
+	}
+	Zapis{
+		ZAP/ZAK =P
+		WN/MA =WN
+		Kwota =220.5000
+		Konto =220-301
+		NumerDokDlaRK =numer = 0
+		IdDlaRozl =19
+		Opis =składka na Fundusz Pracy za pracownika
+		Równoległy =RZ
+	}
+	Zapis{
+		ZAP/ZAK =K
+		WN/MA =MA
+		Kwota =220.5000
+		Konto =131-001
+		NumerDokDlaRK =numer = 0
+		IdDlaRozl =20
+		Opis =składka na Fundusz Pracy za pracownika
+		Równoległy =RZ
+	}
+	Zapis{
+		ZAP/ZAK =P
+		WN/MA =WN
+		Kwota =1613.7000
+		Konto =220-301
+		NumerDokDlaRK =numer = 0
+		IdDlaRozl =21
+		Opis =składka na ub. społ. finans. przez płatnika składek
+		Równoległy =RZ
+	}
+	Zapis{
+		ZAP/ZAK =K
+		WN/MA =MA
+		Kwota =1613.7000
+		Konto =131-001
+		NumerDokDlaRK =numer = 0
+		IdDlaRozl =22
+		Opis =składka na ub. społ. finans. przez płatnika składek
+		Równoległy =RZ
+	}
+	Zapis{
+		ZAP/ZAK =P
+		WN/MA =WN
+		Kwota =1233.9000
+		Konto =220-301
+		NumerDokDlaRK =numer = 0
+		IdDlaRozl =23
+		Opis =składka na ub. społ. finans. przez ubezpieczonego i PFRON
+		Równoległy =RZ
+	}
+	Zapis{
+		ZAP/ZAK =K
+		WN/MA =MA
+		Kwota =1233.9000
+		Konto =131-001
+		NumerDokDlaRK =numer = 0
+		IdDlaRozl =24
+		Opis =składka na ub. społ. finans. przez ubezpieczonego i PFRON
+		Równoległy =RZ
+	}
+	Zapis{
+		ZAP/ZAK =P
+		WN/MA =WN
+		Kwota =698.9500
+		Konto =220-301
+		NumerDokDlaRK =numer = 0
+		IdDlaRozl =25
+		Opis =składka na ub. zdrowotne (u. o pracę)
+		Równoległy =RZ
+	}
+	Zapis{
+		ZAP/ZAK =K
+		WN/MA =MA
+		Kwota =698.9500
+		Konto =131-001
+		NumerDokDlaRK =numer = 0
+		IdDlaRozl =26
+		Opis =składka na ub. zdrowotne (u. o pracę)
+		Równoległy =RZ
+	}
+	Zapis{
+		ZAP/ZAK =P
+		WN/MA =WN
+		Kwota =602.0000
+		Konto =220-201
+		NumerDokDlaRK =numer = 0
+		IdDlaRozl =27
+		Opis =zaliczka na p. doch. odprowadzona do US
+		Równoległy =RZ
+	}
+	Zapis{
+		ZAP/ZAK =K
+		WN/MA =MA
+		Kwota =602.0000
+		Konto =131-001
+		NumerDokDlaRK =numer = 0
+		IdDlaRozl =28
+		Opis =zaliczka na p. doch. odprowadzona do US
+		Równoległy =RZ
+	}
+}
